@@ -2,9 +2,9 @@
   "01": {
     "ok": true,
     "code": 200,
-    "ms": 311,
+    "ms": 272,
     "error": null,
-    "checkedAt": 1797808910463,
+    "checkedAt": 1797820206583,
     "since": 1794857612484
   }
 }
