@@ -7,7 +7,7 @@ Free, serverless endpoint monitor built on GitHub Actions. It pings the URLs lis
 <!-- STATUS:START -->
 | ID | Name | Status | Response | Checked |
 |:--:|:-----|:------:|:--------:|:-------:|
-| 01 | inoob | 🟢 Up | 395 ms | 25 Dec, 06:51 |
+| 01 | inoob | 🟢 Up | 209 ms | 25 Dec, 14:30 |
 
 <sub>Times are in UTC</sub>
 <!-- STATUS:END -->
